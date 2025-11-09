@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Blog</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <h1 class="logo">My Blog</h1>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#create" class="nav-link">Write Post</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="section active">
+            <div class="container">
+                <h2>Recent Posts</h2>
+                <div class="search-bar">
+                    <input type="text" id="searchInput" placeholder="Search posts...">
+                    <button class="btn-secondary" onclick="searchPosts()" >Search</button>
+                </div>
+                <div id="postsContainer" class="posts-grid">
+                    <!-- Posts will be loaded here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Create Post Section -->
+        <section id="create" class="section">
+            <div class="container">
+                <h2>Write New Post</h2>
+                <form id="postForm" class="post-form">
+                    <div class="form-group">
+                        <label for="postTitle">Title:</label>
+                        <input type="text" id="postTitle" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="postContent">Content:</label>
+                        <textarea id="postContent" rows="10" required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="postTags">Tags (comma separated):</label>
+                        <input type="text" id="postTags" placeholder="javascript, web, blog">
+                    </div>
+                    <div class="form-actions">
+                        <button type="submit" class="btn-primary">Publish Post</button>
+                        <button type="button" onclick="clearForm()" class="btn-secondary">Clear</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <h2>About This Blog</h2>
+                <div class="about-content">
+                    <p>Welcome to my personal blog! This is a simple blog application built with vanilla JavaScript.</p>
+                    <p>Features include:</p>
+                    <ul style="list-style-type: decimal">
+                        <li>Create, read, update, and delete blog posts</li>
+                        <li>Search functionality</li>
+                        <li>Local storage for data persistence</li>
+                        <li>Responsive design</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Post Detail Modal -->
+    <div id="postModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="modalContent">
+                <!-- Post details will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="scripts/storage.js"></script>
+    <script src="scripts/blog.js"></script>
+    <script src="scripts/app.js"></script>
+</body>
+</html>

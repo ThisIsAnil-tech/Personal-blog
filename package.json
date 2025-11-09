@@ -1,0 +1,54 @@
+{
+  "name": "personal-blog-app",
+  "version": "1.0.0",
+  "description": "A complete personal blog application built with vanilla JavaScript",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server --port=3000 --open=index.html",
+    "dev": "live-server --port=3000 --open=index.html --watch=styles/,scripts/",
+    "serve": "python -m http.server 8000",
+    "serve-php": "php -S localhost:8000",
+    "build": "echo 'No build process required for vanilla JS app'",
+    "test": "echo 'No tests configured' && exit 0",
+    "lint": "echo 'No linter configured'",
+    "format": "echo 'No formatter configured'"
+  },
+  "keywords": [
+    "blog",
+    "vanilla-javascript",
+    "personal-blog",
+    "crud",
+    "local-storage",
+    "responsive-design",
+    "frontend",
+    "web-app"
+  ],
+  "author": {
+    "name": "Your Name",
+    "email": "your.email@example.com",
+    "url": "https://github.com/yourusername"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/personal-blog-app.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/personal-blog-app/issues"
+  },
+  "homepage": "https://github.com/yourusername/personal-blog-app#readme",
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  },
+  "dependencies": {},
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead",
+    "not ie <= 11"
+  ]
+}
